@@ -22,8 +22,7 @@
         on:click={() => window.scrollTo(0, 0)}>EXTENDED EDITION</button
       >
     </div>
-    <!--* Author Text -->
-    <div class="hidden flex-1 basis-1/3 text-center text-sm sm:block sm:text-base">Website & Design by Alan Berezov</div>
+    <div class="hidden flex-1 basis-1/3 text-center text-sm sm:block sm:text-base"></div>
     <!--* Social Links -->
     <div class="flex flex-1 basis-1/3 justify-end gap-2 text-3xl sm:gap-4">
       <!--* Buttons -->
